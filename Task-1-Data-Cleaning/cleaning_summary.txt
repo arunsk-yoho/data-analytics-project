@@ -1,0 +1,22 @@
+DATA CLEANING SUMMARY
+
+Project: Customer Sales Data Cleaning
+
+Total Original Records: 10
+Total Cleaned Records: 10
+
+Cleaning Operations:
+
+1. Removed extra spaces from text columns.
+2. Standardized customer names and city names.
+3. Filled missing Age using median.
+4. Filled missing Quantity using median.
+5. Checked duplicate records.
+6. Converted Age and Quantity into integer.
+7. Converted Order_Date into datetime format.
+8. Saved cleaned data as CSV.
+
+Output File:
+output/cleaned_customer_sales.csv
+
+Status: Successfully Completed

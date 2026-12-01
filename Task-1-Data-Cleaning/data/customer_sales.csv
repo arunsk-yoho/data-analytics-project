@@ -1,0 +1,11 @@
+Customer_ID,Customer_Name,Gender,Age,City,Product,Quantity,Price,Order_Date
+101, Arun ,Male,25,Chennai,Laptop,1,55000,2026-01-10
+102,Priya,Female,28,Coimbatore,Mobile,2,15000,2026-01-11
+103,Rahul,Male,,Bangalore,Tablet,1,20000,2026-01-12
+104,Divya,Female,32,Chennai,Laptop,1,55000,2026-01-13
+105,Karthik,Male,30,Mumbai,Mobile,,15000,2026-01-14
+106, Priya ,Female,28,Coimbatore,Mobile,2,15000,2026-01-11
+107,Arun,Male,25,chennai,Laptop,1,55000,2026-01-10
+108,Sneha,Female,27,Delhi,Tablet,3,20000,2026-01-15
+109,Vijay,Male,35,Chennai,Mobile,2,15000,2026-01-16
+110,Meena,Female,29,Coimbatore,Laptop,1,55000,2026-01-17
